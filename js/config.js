@@ -6,13 +6,13 @@
 
 const PORTFOLIO_CONFIG = {
   identity: {
-    name: "Alex Doe", // EDIT
-    firstName: "Alex", // EDIT
-    initials: "AD", // EDIT
-    role: "Full-stack developer",
-    location: "Austin, TX", // EDIT
-    timeZone: "America/Chicago", // EDIT — used for the live local time in the footer
-    email: "hello@alexdoe.dev", // EDIT
+    name: "Micmikhai", // EDIT if you want a different display name
+    firstName: "Micmikhai",
+    initials: "M", // EDIT — used in the logo, avatar and social image
+    role: "Full-stack developer", // EDIT — your title
+    location: "Remote", // EDIT — your city, or leave as Remote
+    timeZone: "UTC", // EDIT — used for the live local time in the footer
+    email: "237180045+ronjserrano@users.noreply.github.com", // EDIT — replace with your preferred contact email
     availability: "Available for select projects",
     available: true
   },
@@ -55,10 +55,9 @@ const PORTFOLIO_CONFIG = {
   },
 
   github: {
-    // EDIT: Add your GitHub username to enable live profile stats and your
-    // repository archive. Every public repo is imported automatically.
-    username: "",
-    profileUrl: "https://github.com/", // EDIT
+    // Your public profile stats and repositories are loaded from GitHub.
+    username: "ronjserrano",
+    profileUrl: "https://github.com/ronjserrano",
     repoLimit: 6,
     cacheMinutes: 20,
     exclude: [],
@@ -68,9 +67,10 @@ const PORTFOLIO_CONFIG = {
   },
 
   socials: [
-    { label: "GitHub", href: "https://github.com/", icon: "github" }, // EDIT
-    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "linkedin" }, // EDIT
-    { label: "X / Twitter", href: "https://x.com/", icon: "x" } // EDIT
+    { label: "GitHub", href: "https://github.com/ronjserrano", icon: "github" },
+    // EDIT: add your real LinkedIn / X / other links here when you have them.
+    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "linkedin" },
+    { label: "X / Twitter", href: "https://x.com/", icon: "x" }
   ],
 
   skills: [
@@ -108,10 +108,10 @@ const PORTFOLIO_CONFIG = {
   ],
 
   seo: {
-    title: "Alex Doe — Full-stack developer",
+    title: "Micmikhai — Full-stack developer",
     description:
-      "Portfolio of Alex Doe, a full-stack developer building thoughtful, high-performance digital products.",
-    url: "https://example.com", // EDIT after deploying
+      "Portfolio of Micmikhai (@ronjserrano) — projects, experiments and open-source work.",
+    url: "https://ronjserrano.github.io/", // EDIT after choosing your repository name
     ogImage: "assets/og-image.png"
   }
 };
