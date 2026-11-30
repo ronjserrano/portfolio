@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0d09">
+  <title>Alex Doe — Full-stack developer</title>
+  <meta name="description" content="Portfolio of Alex Doe, a full-stack developer building thoughtful, high-performance digital products.">
+  <meta property="og:title" content="Alex Doe — Full-stack developer">
+  <meta property="og:description" content="I build digital products with purpose and polish. Full-stack engineering, interface design and thoughtful details.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (error) {}
+    })();
+  </script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="#top">
+        <span class="brand-mark" data-initials>AD</span>
+        <span class="brand-copy">
+          <span class="brand-name" data-name>Alex Doe</span>
+          <span class="brand-role">Full-stack developer</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#work"><span>01</span>Work</a>
+        <a href="#about"><span>02</span>About</a>
+        <a href="#open-source" data-github-nav><span>03</span>Open source</a>
+        <a href="#contact"><span>04</span>Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#icon-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#icon-moon"></use></svg>
+        </button>
+        <a class="github-button" data-github-profile href="https://github.com/" target="_blank" rel="noreferrer" aria-label="View GitHub profile">
+          <svg class="icon" aria-hidden="true"><use href="#icon-github"></use></svg>
+          <span>GitHub</span>
+          <svg class="icon icon-xs" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+        </a>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav" aria-label="Mobile">
+        <a href="#work"><span>01</span>Work</a>
+        <a href="#about"><span>02</span>About</a>
+        <a href="#open-source" data-github-nav><span>03</span>Open source</a>
+        <a href="#contact"><span>04</span>Contact</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <div class="mobile-socials" data-socials></div>
+        <a class="mobile-email" data-email-link href="mailto:hello@alexdoe.dev">hello@alexdoe.dev</a>
+        <p class="mono">Austin, TX · <span data-year>2026</span></p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="hero-kicker reveal">
+          <span class="availability-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-availability>Available for select projects</span>
+          </span>
+          <span class="kicker-rule" aria-hidden="true"></span>
+          <span class="kicker-label" data-eyebrow>Portfolio / 2026</span>
+        </div>
+
+        <h1 class="hero-title reveal" id="hero-title" data-hero-heading>
+          I build digital products with <em>purpose</em> &amp; polish.
+        </h1>
+
+        <p class="hero-intro reveal" data-hero-intro>
+          I'm a full-stack developer turning complex problems into fast, intuitive software — from the first wireframe to the final deploy.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#work">
+            <span data-primary-cta>Explore my work</span>
+            <span class="button-icon">
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+            </span>
+          </a>
+          <a class="button button-ghost" href="#contact">
+            <span data-secondary-cta>Start a conversation</span>
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+
+        <div class="hero-foot reveal">
+          <div class="hero-socials" data-socials></div>
+          <p class="hero-foot-note"><span class="status-dot status-dot-sm" aria-hidden="true"></span> Building in public since 2021</p>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-panel">
+          <div class="panel-head">
+            <span class="mono">PROFILE / 001</span>
+            <span class="panel-status mono"><i aria-hidden="true"></i>OPEN</span>
+          </div>
+
+          <div class="orbital" aria-hidden="true">
+            <div class="orbital-ring orbital-ring-outer"></div>
+            <div class="orbital-ring orbital-ring-mid"></div>
+            <div class="orbital-ring orbital-ring-inner"></div>
+            <span class="orbital-cross cross-a"></span>
+            <span class="orbital-cross cross-b"></span>
+            <span class="orbital-cross cross-c"></span>
+            <span class="orbital-cross cross-d"></span>
+
+            <div class="orbital-core">
+              <span class="avatar" data-avatar>AD</span>
+              <span class="avatar-label mono">FULL-STACK<br>DEVELOPER</span>
+            </div>
+
+            <span class="orbit-chip orbit-chip-1"><span>01</span>TypeScript</span>
+            <span class="orbit-chip orbit-chip-2"><span>02</span>React</span>
+            <span class="orbit-chip orbit-chip-3"><span>03</span>Node.js</span>
+            <span class="orbit-chip orbit-chip-4"><span>04</span>Postgres</span>
+            <span class="orbit-satellite"></span>
+          </div>
+
+          <div class="panel-data">
+            <div class="panel-data-item">
+              <span class="mono">BASED IN</span>
+              <strong data-location>Austin, TX</strong>
+            </div>
+            <div class="panel-data-item">
+              <span class="mono">FOCUS</span>
+              <strong>Product engineering</strong>
+            </div>
+            <div class="panel-data-item">
+              <span class="mono">STATUS</span>
+              <strong class="accent-text" data-panel-status>Available</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-sticker" aria-hidden="true">
+          <svg class="icon" aria-hidden="true"><use href="#icon-spark"></use></svg>
+          <span>Design-minded<br>engineering</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolkit-strip" aria-label="Technologies I work with">
+      <div class="toolkit-label mono"><span>TOOLKIT</span><span class="toolkit-line" aria-hidden="true"></span></div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track" id="skill-marquee"></div>
+      </div>
+    </div>
+
+    <section class="section work-section shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div class="section-label reveal"><span>01</span> Selected work</div>
+        <div class="section-title-row">
+          <h2 class="section-title reveal" id="work-title">Things I've <em>built.</em></h2>
+          <p class="section-intro reveal">
+            A few products, tools and experiments I'm proud of. Each one started as a problem worth solving.
+          </p>
+        </div>
+      </div>
+
+      <div class="work-toolbar reveal">
+        <div class="filter-list" id="project-filters" role="group" aria-label="Filter projects"></div>
+        <div class="work-search-wrap">
+          <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+          <input class="work-search" id="project-search" type="search" placeholder="Search projects" aria-label="Search projects" autocomplete="off">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+      </div>
+
+      <div class="project-grid" id="project-grid"></div>
+      <div class="empty-state" id="projects-empty" hidden>
+        <span class="mono">NO MATCHES</span>
+        <p>Nothing here yet. Try a different filter or search term.</p>
+        <button class="text-button" type="button" id="clear-project-filters">Clear filters</button>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-label reveal"><span>02</span> About</div>
+
+        <div class="about-grid">
+          <div class="about-sticky">
+            <h2 class="section-title about-title reveal" id="about-title">Engineer by craft.<br><em>Product thinker</em> by default.</h2>
+            <div class="about-portrait reveal" aria-hidden="true">
+              <span class="portrait-initials" data-initials>AD</span>
+              <span class="portrait-grid"></span>
+              <span class="portrait-label mono">INFP? NO — <br>JUST CURIOUS.</span>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="about-lead reveal" data-about-lead>
+              I care about the whole product, not just the ticket. The architecture, the copy, the empty states, the 40ms interaction that makes an interface feel alive.
+            </p>
+            <div class="about-paragraphs reveal" data-about-copy>
+              <p>My sweet spot is early-stage product work: taking a fuzzy idea, finding the shortest honest path to something useful, and building it well enough to grow. I move comfortably between design tools, APIs, databases, and deployment pipelines.</p>
+            </div>
+
+            <div class="principles" id="principles"></div>
+
+            <div class="about-facts reveal">
+              <div class="fact">
+                <span class="fact-label mono">CURRENTLY</span>
+                <p>Building thoughtful tools for the web — and learning in public along the way.</p>
+              </div>
+              <div class="fact">
+                <span class="fact-label mono">GOOD AT</span>
+                <p>Zero-to-one product builds, interface systems and making complex things feel simple.</p>
+              </div>
+              <div class="fact">
+                <span class="fact-label mono">OFF SCREEN</span>
+                <p>Trail running, film photography, and convincing myself I need one more side project.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-block">
+          <div class="stack-head reveal">
+            <span class="mono">THE TOOLKIT</span>
+            <p>Sharp tools, chosen on purpose.</p>
+          </div>
+          <div class="stack-grid" id="stack-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section github-section" id="open-source" aria-labelledby="github-title" hidden>
+      <div class="shell">
+        <div class="section-heading">
+          <div class="section-label reveal"><span>03</span> Open source</div>
+          <div class="section-title-row">
+            <h2 class="section-title reveal" id="github-title">Built in <em>public.</em></h2>
+            <p class="section-intro reveal">
+              Repositories, experiments and useful little things — pulled straight from GitHub, so this archive stays current.
+            </p>
+          </div>
+        </div>
+
+        <div class="github-profile-skeleton" id="github-profile-skeleton" aria-hidden="true">
+          <span class="skeleton-avatar"></span>
+          <div class="skeleton-lines"><span></span><span></span></div>
+        </div>
+
+        <div class="github-profile-card" id="github-profile" hidden>
+          <div class="gh-identity">
+            <span class="gh-avatar-wrap">
+              <img class="gh-avatar" id="gh-avatar" src="" alt="" width="56" height="56">
+              <span class="gh-pulse" aria-hidden="true"></span>
+            </span>
+            <div>
+              <span class="mono gh-kicker">LIVE FROM GITHUB</span>
+              <p class="gh-name" id="gh-name"></p>
+              <a class="gh-handle" id="gh-handle" href="#" target="_blank" rel="noreferrer"></a>
+            </div>
+          </div>
+          <p class="gh-bio" id="gh-bio"></p>
+          <div class="gh-stats">
+            <div><strong id="gh-repo-count">—</strong><span>Repositories</span></div>
+            <div><strong id="gh-followers">—</strong><span>Followers</span></div>
+            <div><strong id="gh-stars">—</strong><span>Stars earned</span></div>
+          </div>
+          <a class="github-button github-button-solid" data-github-profile href="https://github.com/" target="_blank" rel="noreferrer">
+            <span>View profile</span>
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+
+        <div class="repo-list" id="repo-list" aria-live="polite"></div>
+        <div class="repo-empty" id="repo-empty" hidden>
+          <span class="mono">SYNC UNAVAILABLE</span>
+          <p>GitHub couldn't be reached right now. <a data-github-profile href="https://github.com/" target="_blank" rel="noreferrer">Browse the repositories on GitHub</a> instead.</p>
+        </div>
+
+        <div class="github-actions">
+          <button class="button button-ghost" type="button" id="show-all-repos" hidden>
+            <span>Show all repositories</span>
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+          </button>
+          <a class="text-link" data-github-profile href="https://github.com/" target="_blank" rel="noreferrer">
+            See everything on GitHub
+            <svg class="icon icon-xs" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section shell" id="contact" aria-labelledby="contact-title">
+      <div class="section-label reveal"><span>04</span> Contact</div>
+      <div class="contact-inner">
+        <div class="contact-mark reveal" aria-hidden="true">
+          <span class="status-dot"></span>
+          <span class="mono" data-availability>Available for select projects</span>
+        </div>
+        <h2 class="contact-title reveal" id="contact-title">Have a problem<br>worth <em>solving?</em></h2>
+        <p class="contact-copy reveal">
+          I'm always happy to talk about ambitious products, tricky engineering problems, or where the two meet. No pitch deck required.
+        </p>
+        <div class="contact-actions reveal">
+          <a class="email-link" data-email-link href="mailto:hello@alexdoe.dev">
+            <span data-email>hello@alexdoe.dev</span>
+            <span class="email-arrow">
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </span>
+          </a>
+          <button class="copy-button" type="button" id="copy-email" data-copy-email>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#icon-copy"></use></svg>
+            <span>Copy email</span>
+          </button>
+        </div>
+        <div class="contact-socials reveal" data-socials></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <a class="footer-brand" href="#top">
+          <span class="brand-mark" data-initials>AD</span>
+          <span>
+            <strong data-name>Alex Doe</strong>
+            <small>Full-stack developer</small>
+          </span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> <span data-name>Alex Doe</span></span>
+        <span class="footer-note">Designed &amp; built from scratch.</span>
+        <span class="footer-time"><span class="status-dot status-dot-xs" aria-hidden="true"></span><span id="local-time">—</span> local time</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" type="button" id="dialog-close" aria-label="Close project details">
+        <svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+      <div class="dialog-art" id="dialog-art" aria-hidden="true"></div>
+      <div class="dialog-content">
+        <div class="dialog-eyebrow">
+          <span class="mono" id="dialog-index">CASE STUDY / 01</span>
+          <span class="mono" id="dialog-year">2025</span>
+        </div>
+        <h2 id="dialog-title">Project</h2>
+        <p class="dialog-subtitle" id="dialog-subtitle"></p>
+        <p class="dialog-description" id="dialog-description"></p>
+        <div class="dialog-details" id="dialog-details"></div>
+        <div class="dialog-highlights-wrap">
+          <span class="mono">HIGHLIGHTS</span>
+          <ul class="dialog-highlights" id="dialog-highlights"></ul>
+        </div>
+        <div class="dialog-tags" id="dialog-tags"></div>
+        <div class="dialog-actions" id="dialog-actions"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-message">Email copied to clipboard</span>
+  </div>
+
+  <noscript>
+    <div class="noscript">This portfolio uses JavaScript to display projects and sync GitHub. Please enable JavaScript to see everything.</div>
+  </noscript>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.66.5 12.03c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.56l-.02-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.78 2.7 1.27 3.36.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.71 0-1.26.45-2.29 1.18-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.18 1.19a10.9 10.9 0 0 1 5.8 0c2.2-1.5 3.17-1.19 3.17-1.19.62 1.59.23 2.76.11 3.06.74.81 1.18 1.84 1.18 3.1 0 4.44-2.7 5.42-5.26 5.7.41.36.78 1.07.78 2.16l-.02 3.2c0 .3.2.66.8.55A11.53 11.53 0 0 0 23.5 12.03C23.5 5.66 18.35.5 12 .5Z"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.46l8.6-9.83L0 1.15h7.6l5.24 6.93 6.06-6.93Zm-1.3 19.5h2.04L6.48 3.23H4.3L17.6 20.65Z"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 14.4A8.6 8.6 0 0 1 9.6 3.5a8.7 8.7 0 1 0 10.9 10.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 2c.6 5.7 4.3 9.4 10 10-5.7.6-9.4 4.3-10 10-.6-5.7-4.3-9.4-10-10 5.7-.6 9.4-4.3 10-10Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+</body>
+</html>
