@@ -111,7 +111,7 @@ const PORTFOLIO_CONFIG = {
     title: "Micmikhai — Full-stack developer",
     description:
       "Portfolio of Micmikhai (@ronjserrano) — projects, experiments and open-source work.",
-    url: "https://ronjserrano.github.io/", // EDIT after choosing your repository name
+    url: "https://ronjserrano.github.io/portfolio/",
     ogImage: "assets/og-image.png"
   }
 };
