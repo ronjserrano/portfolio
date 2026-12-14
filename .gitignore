@@ -1,0 +1,31 @@
+
+# C++ compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.dll
+
+# Java compiled files
+*.class
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# VS Code temporary files
+tempCodeRunnerFile.*
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Nested project with its own Git repository (separate private repo).
+# Ignored here so it is never added to this one as a broken submodule.
+ai-research-assistant/
