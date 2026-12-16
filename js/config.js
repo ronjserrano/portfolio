@@ -12,7 +12,7 @@ const PORTFOLIO_CONFIG = {
     role: "Full-stack developer", // EDIT — your title
     location: "Remote", // EDIT — your city, or leave as Remote
     timeZone: "UTC", // EDIT — used for the live local time in the footer
-    email: "237180045+ronjserrano@users.noreply.github.com", // EDIT — replace with your preferred contact email
+    email: "237180045+micmikhai@users.noreply.github.com", // EDIT — replace with your preferred contact email
     availability: "Available for select projects",
     available: true
   },
@@ -56,8 +56,8 @@ const PORTFOLIO_CONFIG = {
 
   github: {
     // Your public profile stats and repositories are loaded from GitHub.
-    username: "ronjserrano",
-    profileUrl: "https://github.com/ronjserrano",
+    username: "micmikhai",
+    profileUrl: "https://github.com/micmikhai",
     repoLimit: 6,
     cacheMinutes: 20,
     exclude: [],
@@ -67,7 +67,7 @@ const PORTFOLIO_CONFIG = {
   },
 
   socials: [
-    { label: "GitHub", href: "https://github.com/ronjserrano", icon: "github" },
+    { label: "GitHub", href: "https://github.com/micmikhai", icon: "github" },
     // EDIT: add your real LinkedIn / X / other links here when you have them.
     { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "linkedin" },
     { label: "X / Twitter", href: "https://x.com/", icon: "x" }
@@ -110,8 +110,8 @@ const PORTFOLIO_CONFIG = {
   seo: {
     title: "Micmikhai — Full-stack developer",
     description:
-      "Portfolio of Micmikhai (@ronjserrano) — projects, experiments and open-source work.",
-    url: "https://ronjserrano.github.io/portfolio/",
+      "Portfolio of Micmikhai (@micmikhai) — projects, experiments and open-source work.",
+    url: "https://micmikhai.github.io/portfolio/",
     ogImage: "assets/og-image.png"
   }
 };
